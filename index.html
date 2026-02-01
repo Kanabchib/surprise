@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kanab ❤️ Geetanjali</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="bg"></div>
+
+<div class="card" id="gate1">
+  <h1>Hey beautiful 👀</h1>
+  <p>Are you Geetanjali?</p>
+  <button onclick="goToGate2()">Yes</button>
+</div>
+
+<div class="card hidden" id="gate2">
+  <p>City where you first met Kanab?</p>
+  <input id="cityAnswer">
+  <button onclick="checkCity()">Verify</button>
+</div>
+
+<div class="card hidden" id="puzzleBox">
+  <h2 id="stageTitle"></h2>
+
+  <div class="photo-frame">
+    <img id="photo">
+  </div>
+
+  <p id="question"></p>
+
+  <input id="answerInput">
+  <button onclick="checkAnswer()">Submit</button>
+
+  <p id="loveLine" class="hidden"></p>
+  <button id="nextBtn" class="hidden" onclick="nextPuzzle()">Next</button>
+</div>
+
+<!-- WRONG ANSWER POPUP -->
+<div id="wrongPopup" class="popup hidden">
+  <img src="photo8.jpeg">
+  <p id="wrongText"></p>
+  <button onclick="closeWrong()">Try again</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
